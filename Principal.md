@@ -7,12 +7,3 @@ El '''Club de Robótica''' es un emprendimiento extracurricular, llevado a cabo 
 ## Novedades ##
 
 Reuniones los días Jueves de 16 a 18hs en el Laboratorio Central de Electrónica Anexo
-
-***
-
-## ¿Cómo participar? ##
-
-En la sección  '''[[Contacto]]''' se puede acceder a los distintos medios de comunicación con los integrantes del CdR.
-
-
-### Los esperamos! ###
